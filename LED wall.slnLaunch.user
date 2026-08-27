@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "Neues Profil",
+    "Projects": []
+  },
+  {
+    "Name": "Tetris",
+    "Projects": [
+      {
+        "Path": "LED wall\\LED wall.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Tetris\\Tetris.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

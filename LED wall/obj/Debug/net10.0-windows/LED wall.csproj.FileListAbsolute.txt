@@ -1,0 +1,20 @@
+C:\Users\Peter\source\repos\LED wall\LED wall\bin\Debug\net10.0-windows\LED wall.exe
+C:\Users\Peter\source\repos\LED wall\LED wall\bin\Debug\net10.0-windows\LED wall.deps.json
+C:\Users\Peter\source\repos\LED wall\LED wall\bin\Debug\net10.0-windows\LED wall.runtimeconfig.json
+C:\Users\Peter\source\repos\LED wall\LED wall\bin\Debug\net10.0-windows\LED wall.dll
+C:\Users\Peter\source\repos\LED wall\LED wall\bin\Debug\net10.0-windows\LED wall.pdb
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\LED wall_MarkupCompile.cache
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\LED wall_MarkupCompile.lref
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\LED wall.g.resources
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\LED wall.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\LED wall.AssemblyInfoInputs.cache
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\LED wall.AssemblyInfo.cs
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\LED wall.csproj.CoreCompileInputs.cache
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\LED wall.dll
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\refint\LED wall.dll
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\LED wall.pdb
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\LED wall.genruntimeconfig.cache
+C:\Users\Peter\source\repos\LED wall\LED wall\obj\Debug\net10.0-windows\ref\LED wall.dll

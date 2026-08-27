@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LED wall/LED wall.csproj" />
+  <Project Path="Tetris/Tetris.csproj" />
+</Solution>

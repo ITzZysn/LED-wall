@@ -1,0 +1,14 @@
+C:\Users\Peter\source\repos\LED wall\Tetris\obj\Debug\net10.0\Tetris.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Peter\source\repos\LED wall\Tetris\obj\Debug\net10.0\Tetris.AssemblyInfoInputs.cache
+C:\Users\Peter\source\repos\LED wall\Tetris\obj\Debug\net10.0\Tetris.AssemblyInfo.cs
+C:\Users\Peter\source\repos\LED wall\Tetris\obj\Debug\net10.0\Tetris.csproj.CoreCompileInputs.cache
+C:\Users\Peter\source\repos\LED wall\Tetris\bin\Debug\net10.0\Tetris.exe
+C:\Users\Peter\source\repos\LED wall\Tetris\bin\Debug\net10.0\Tetris.deps.json
+C:\Users\Peter\source\repos\LED wall\Tetris\bin\Debug\net10.0\Tetris.runtimeconfig.json
+C:\Users\Peter\source\repos\LED wall\Tetris\bin\Debug\net10.0\Tetris.dll
+C:\Users\Peter\source\repos\LED wall\Tetris\bin\Debug\net10.0\Tetris.pdb
+C:\Users\Peter\source\repos\LED wall\Tetris\obj\Debug\net10.0\Tetris.dll
+C:\Users\Peter\source\repos\LED wall\Tetris\obj\Debug\net10.0\refint\Tetris.dll
+C:\Users\Peter\source\repos\LED wall\Tetris\obj\Debug\net10.0\Tetris.pdb
+C:\Users\Peter\source\repos\LED wall\Tetris\obj\Debug\net10.0\Tetris.genruntimeconfig.cache
+C:\Users\Peter\source\repos\LED wall\Tetris\obj\Debug\net10.0\ref\Tetris.dll
